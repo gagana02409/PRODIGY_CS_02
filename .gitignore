@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+
+decrypted.png
+encrypted.png
+sample.png
+myphoto.png
+myphoto_decrypted.png
+myphoto_encrypted.png
+myphoto_test_decrypted.png
+myphoto_test_encrypted.png
